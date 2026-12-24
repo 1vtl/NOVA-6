@@ -1,15 +1,18 @@
 # NOVA-6
 
-## This lab is meant to explore the world of IT, exploring the basics of networking, cybersecurity and more.
+Personal lab for hands-on IT, networking, and cybersecurity fundamentals.
 
-### Goals:
-Realistically there aren’t any specific 
-goals to achieve other than 
-to tinker around with tools 
-and get more comfortable using it.
-So the goals will be updated whenever
-I dive into a specific field.
+## Goals
 
+Open-ended for now. Objectives and tools are added as I pick up new topics.
 
+## Setup
 
+- **Main PC** — Workstation for managing lab devices via SSH and the Proxmox web UI.
+- **Attack laptop** — Dedicated machine for running security tests against VMs on the VM host.
 
+### Proxmox Cluster
+
+- **Management node (Laptop)** — Primary node for cluster administration.
+- **VM host (PC)** — Runs virtual machines for testing.
+- **Storage node (PC)** — Holds backups for important files.
