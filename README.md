@@ -13,7 +13,13 @@ Open-ended for now. Objectives and tools are added as I pick up new topics.
 
 ### Proxmox Cluster
 
-```
+- **Management node (Laptop)** — Primary node for cluster administration.
+- **VM host (PC)** — Runs virtual machines for testing.
+- **Storage node (PC)** — Holds backups for important files.
+
+
+## Cluster Topology & Hardware
+```text
                 +---------------------------+
                 |          Main PC          |
                 |    Control Workstation    |
@@ -49,13 +55,6 @@ Open-ended for now. Objectives and tools are added as I pick up new topics.
 |  +----------------------+  |
 +----------------------------+
 ```
-
-- **Management node (Laptop)** — Primary node for cluster administration.
-- **VM host (PC)** — Runs virtual machines for testing.
-- **Storage node (PC)** — Holds backups for important files.
-
-
-## Cluster Topology & Hardware
 
 NOVA-6 runs a 3-node Proxmox VE cluster (for now) managed from a separate
 workstation. 
