@@ -13,6 +13,43 @@ Open-ended for now. Objectives and tools are added as I pick up new topics.
 
 ### Proxmox Cluster
 
+```
+                +---------------------------+
+                |          Main PC          |
+                |    Control Workstation    |
+                |      (SSH / Web UI)       |
+                +-------------+-------------+
+                              |
+                    +---------+---------+
+                    |  Ethernet Switch  |
+                    +---------+---------+
+                              |
+              +---------------+---------------+
+              |                               |
++-------------v--------------+      +---------v----------+
+|  Proxmox VE Cluster        |      |    ASUS Laptop     |
+|  (24 GB -> 48 GB planned)  |      |  Standalone Host   |
+|                            |      |   (Non-Cluster)    |
+|  +----------------------+  |      |                    |
+|  | ThinkPad T14         |  |      | Attack Node        |
+|  | Head & Primary VMs   |  |      | 8 GB RAM, GTX 1050 |
+|  | 16 GB RAM            |  |      +--------------------+
+|  +----------------------+  |
+|                            |
+|  +----------------------+  |
+|  | OptiPlex 3010 SFF    |  |
+|  | Quorum & VM Testing  |  |
+|  | 4 GB -> 16 GB RAM    |  |
+|  +----------------------+  |
+|                            |
+|  +----------------------+  |
+|  | Desktop PC (2 TB)    |  |
+|  | Storage & Backups    |  |
+|  | 4 GB -> 16 GB RAM    |  |
+|  +----------------------+  |
++----------------------------+
+```
+
 - **Management node (Laptop)** — Primary node for cluster administration.
 - **VM host (PC)** — Runs virtual machines for testing.
 - **Storage node (PC)** — Holds backups for important files.
