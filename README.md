@@ -49,7 +49,7 @@ Open-ended for now. Objectives and tools are added as I pick up new topics.
 |  +----------------------+  |
 |                            |
 |  +----------------------+  |
-|  | Desktop PC (2 TB)    |  |
+|  | Dell OptiPlex 790    |  |
 |  | Storage & Backups    |  |
 |  | 4 GB -> 16 GB RAM    |  |
 |  +----------------------+  |
@@ -73,7 +73,7 @@ standardizing every node at 16 GB.
 It uses an LGA 1155 platform with a 2nd-gen Intel Core i5 and holds
 4 GB of RAM, planned for an upgrade to 16 GB.
 
-**Desktop PC (2 TB)** handles storage and backup duties. It uses an
+**Dell OptiPlex 790** handles storage and backup duties. It uses an
 LGA 1155 DDR3 platform with 2 TB of storage and holds 4 GB of RAM,
 also planned for an upgrade to 16 GB.
 
@@ -83,21 +83,6 @@ equipped with an NVIDIA GTX 1050 and 8 GB of RAM.
 **Main PC** serves as the control workstation for SSH and Proxmox Web
 UI access, running a Debian 13 and Windows 11 dual-boot setup.
 
-### Dell OptiPlex 3010 SFF Specifications
-
-Baseline specifications for the OptiPlex 3010 SFF node (exact CPU SKU
-and motherboard revision remain pending verification):
-
-- Regulatory model: `D04S` (`D04S001`)
-- Motherboard: Dell `T10XW` / `0T10XW` (Intel H61 Express, LGA 1155)
-- CPU: 2nd-gen Intel Core i5 (exact SKU pending BIOS `F2` check)
-- Memory: 2x 240-pin DDR3 DIMM slots, non-ECC unbuffered,
-  1333/1600 MHz
-  - OEM manual specifies 8 GB max (16 GB via 2x8 GB in practice)
-- Expansion: 1x PCIe 2.0 x16 and 1x PCIe 2.0 x1 (low-profile only)
-- Storage: 2x SATA ports
-- I/O: HDMI 1.2, VGA, RJ-45 Gigabit Ethernet, 8x USB 2.0
-- Power: 240 W SFF PSU
 
 ### Planned Upgrades
 
@@ -108,7 +93,7 @@ nodes:
 - Memory kits (2x): TEAMGROUP Elite DDR3 16 GB (2x8 GB), 1600 MHz,
   CL11, 1.5 V, 240-pin non-ECC unbuffered desktop UDIMM
   (`TED316G1600C11DC01`)
-  - Target nodes: Dell OptiPlex 3010 SFF and Desktop PC (2 TB)
+  - Target nodes: Dell OptiPlex 3010 SFF and Dell OptiPlex 790
   - Note: order the desktop UDIMM variant, not SO-DIMM (`-S01`)
 - Pending verification: record exact CPU SKUs for both LGA 1155
   desktops via BIOS (`F2`) or `lscpu`, plus the motherboard `DP/N`.
